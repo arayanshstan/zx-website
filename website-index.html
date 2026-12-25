@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="ZX BATTLE — play skill-based gaming tournaments in Solo, Duo and Squad. BR, CS and LW matches, Per Kill, Free Match and Survival modes. Download the Android app." />
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<title>ZX BATTLE — Play Tournaments. Prove Your Skill.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0714; --bg2:#0f0a1f; --card:#171126; --card2:#1d1533;
+    --line:rgba(139,83,255,.28); --line-soft:rgba(255,255,255,.08);
+    --purple:#8B53FF; --purple2:#6B3ADB; --violet:#b18cff; --cyan:#38e1ff;
+    --text:#f4f1ff; --muted:#b9aed6; --gold:#ffd76a; --green:#2ee6a8;
+    --grad:linear-gradient(120deg,#8B53FF,#6B3ADB);
+    --cut:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Rajdhani",system-ui,sans-serif; background:var(--bg); color:var(--text);
+    overflow-x:hidden; line-height:1.5; font-size:17px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  body::before{
+    content:""; position:fixed; inset:0; z-index:-2; pointer-events:none;
+    background:
+      radial-gradient(720px 460px at 85% -5%, rgba(139,83,255,.30), transparent 62%),
+      radial-gradient(640px 440px at -10% 32%, rgba(107,58,219,.22), transparent 60%),
+      radial-gradient(560px 420px at 90% 78%, rgba(56,225,255,.08), transparent 60%),
+      linear-gradient(180deg,#0d0820,#0a0714 42%,#080510);
+  }
+  body::after{
+    content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.5;
+    background-image:linear-gradient(rgba(139,83,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(139,83,255,.05) 1px,transparent 1px);
+    background-size:44px 44px;
+    mask-image:linear-gradient(180deg,black,transparent 72%);
+    -webkit-mask-image:linear-gradient(180deg,black,transparent 72%);
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+  h1,h2,h3,.display{font-family:"Orbitron",sans-serif;line-height:1.12;letter-spacing:.02em}
+  .grad-text{background:linear-gradient(95deg,#c9a8ff,#8B53FF 45%,#38e1ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,7,20,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .nav{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;min-height:44px}
+  .zlogo{
+    width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;position:relative;
+    background:var(--grad);
+    clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%);
+    box-shadow:0 0 24px rgba(139,83,255,.55);
+  }
+  .zlogo span{font-family:"Orbitron",sans-serif;font-weight:900;font-size:26px;color:#fff;transform:skewX(-8deg);text-shadow:2px 2px 0 rgba(0,0,0,.35)}
+  .zlogo::after{content:"";position:absolute;right:5px;bottom:5px;width:14px;height:3px;background:var(--cyan);transform:rotate(-38deg)}
+  /* Owner logo (embedded, compressed) — header / hero / footer / previews */
+  .zx-logo{background-image:url("data:image/webp;base64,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");background-size:cover;background-position:center;background-color:#000}
+  .zx-logo::after{content:none}
+  .hero-logo{width:104px;height:104px;display:block;margin:0 0 20px;clip-path:polygon(0 0,100% 0,100% 78%,78% 100%,0 100%);box-shadow:0 0 38px rgba(139,83,255,.55);border:1px solid rgba(177,140,255,.45)}
+  @media (max-width:900px){.hero-logo{margin-inline:auto}}
+  .brand-name{font-family:"Orbitron",sans-serif;font-weight:800;font-size:19px;letter-spacing:.06em}
+  .brand-name em{font-style:normal;color:var(--violet)}
+  .brand-tag{display:block;font-family:"Rajdhani",sans-serif;font-weight:600;font-size:11px;letter-spacing:.34em;color:var(--muted)}
+  nav.links{display:flex;gap:6px;margin-left:auto}
+  nav.links a{padding:10px 13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:14px;color:var(--muted);border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+  nav.links a:hover{color:#fff;background:rgba(139,83,255,.14)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:"Orbitron",sans-serif;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+    padding:15px 26px;min-height:52px;color:#fff;background:var(--grad);border:0;cursor:pointer;
+    clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+    box-shadow:0 10px 34px rgba(139,83,255,.45);transition:transform .18s ease,filter .18s ease;
+    font-size:15px;text-align:center;
+  }
+  .btn:hover{transform:translateY(-2px);filter:brightness(1.14)}
+  .btn:active{transform:translateY(0)}
+  .btn svg{width:20px;height:20px;flex:0 0 20px}
+  .btn-ghost{background:rgba(139,83,255,.10);box-shadow:inset 0 0 0 1px var(--line);color:var(--text)}
+  .btn-sm{padding:11px 18px;min-height:44px;font-size:13px}
+  .nav .btn{margin-left:8px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:64px 0 54px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+  .live-pill{
+    display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--line);
+    background:rgba(139,83,255,.12);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;
+    clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+  }
+  .live-dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(46,230,168,.6);animation:pulse 1.8s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,230,168,0)}100%{box-shadow:0 0 0 0 rgba(46,230,168,0)}}
+  .hero h1{font-size:clamp(38px,6vw,66px);font-weight:900;text-transform:uppercase;margin:20px 0 16px}
+  .hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:34em;font-weight:500}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 14px}
+  .hero-note{color:var(--muted);font-size:14.5px;font-weight:600}
+  .hero-note b{color:var(--gold)}
+  .trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:640px}
+  .trust{
+    display:flex;gap:11px;align-items:flex-start;padding:14px;background:rgba(23,17,38,.78);
+    border:1px solid var(--line-soft);
+    clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  }
+  .trust svg{width:22px;height:22px;flex:0 0 22px;color:var(--violet);margin-top:2px}
+  .trust b{display:block;font-size:15.5px;line-height:1.2}
+  .trust span{color:var(--muted);font-size:13.5px;line-height:1.3;display:block;margin-top:2px}
+
+  /* Phone mockup (pure CSS, original UI) */
+  .phone-stage{display:flex;justify-content:center;position:relative}
+  .phone-stage::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(139,83,255,.4),transparent 65%);filter:blur(10px);top:8%}
+  .phone{
+    position:relative;width:min(300px,82vw);aspect-ratio:300/610;background:#0c0819;border:1px solid rgba(177,140,255,.5);
+    border-radius:36px;padding:14px 14px 18px;box-shadow:0 34px 80px rgba(0,0,0,.65),0 0 0 6px #17102b,0 0 54px rgba(139,83,255,.35);
+    animation:floaty 5.5s ease-in-out infinite;
+  }
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+  .phone-notch{width:96px;height:20px;background:#17102b;border-radius:0 0 14px 14px;margin:-14px auto 12px}
+  .app-head{display:flex;align-items:center;gap:9px;margin-bottom:13px}
+  .app-head .zlogo{width:34px;height:34px;flex-basis:34px}.app-head .zlogo span{font-size:20px}
+  .app-head b{font-family:"Orbitron",sans-serif;font-size:14px;letter-spacing:.05em}
+  .app-head small{display:block;color:var(--muted);font-size:11px;letter-spacing:.18em}
+  .wallet-chip{margin-left:auto;background:rgba(255,215,106,.13);border:1px solid rgba(255,215,106,.4);color:var(--gold);font-weight:800;padding:5px 11px;border-radius:999px;font-size:13.5px}
+  .app-banner{
+    background:linear-gradient(125deg,#8B53FF,#6B3ADB 55%,#3d1f8f);padding:15px 16px;margin-bottom:12px;position:relative;overflow:hidden;
+    clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  }
+  .app-banner::after{content:"Z";position:absolute;right:2px;top:-26px;font-family:"Orbitron",sans-serif;font-weight:900;font-size:104px;color:rgba(255,255,255,.14);transform:skewX(-10deg)}
+  .app-banner small{letter-spacing:.28em;font-weight:700;font-size:10.5px;color:#e6dbff}
+  .app-banner b{display:block;font-family:"Orbitron",sans-serif;font-size:18px;margin:3px 0 2px;position:relative;z-index:1}
+  .app-banner span{font-size:13px;color:#e9e2ff;font-weight:600}
+  .app-sec{font-family:"Orbitron",sans-serif;font-size:11.5px;letter-spacing:.2em;color:var(--muted);margin:13px 2px 8px}
+  .match{
+    display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--line-soft);padding:11px 12px;margin-bottom:9px;
+    clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px);
+  }
+  .match-badge{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;font-family:"Orbitron",sans-serif;font-weight:800;font-size:13px;color:#fff;background:var(--grad);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+  .match-badge.cyan{background:linear-gradient(120deg,#0e9bbd,#38e1ff)}
+  .match-badge.gold{background:linear-gradient(120deg,#c9920e,#ffd76a);color:#2a1d00}
+  .match b{font-size:15px;line-height:1.15;display:block}
+  .match span{color:var(--muted);font-size:12.5px;font-weight:600}
+  .match .join{margin-left:auto;background:var(--grad);color:#fff;font-weight:800;font-size:12.5px;padding:7px 13px;letter-spacing:.05em;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
+  .app-tabs{display:flex;justify-content:space-around;border-top:1px solid var(--line-soft);padding-top:11px;margin-top:12px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.08em;text-align:center}
+  .app-tabs .on{color:var(--violet)}
+  .app-tabs i{display:block;font-style:normal;font-size:17px;line-height:1.1}
+
+  /* ---------- Ticker ---------- */
+  .ticker{border-block:1px solid var(--line-soft);background:rgba(23,17,38,.55);overflow:hidden;padding:13px 0}
+  .ticker-track{display:flex;gap:44px;width:max-content;animation:tick 26s linear infinite;font-family:"Orbitron",sans-serif;font-weight:700;letter-spacing:.18em;font-size:13px;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+  .ticker-track b{color:var(--violet)}
+  @keyframes tick{to{transform:translateX(-50%)}}
+
+  /* ---------- Sections ---------- */
+  section{padding:74px 0}
+  .sec-head{max-width:720px;margin-bottom:38px}
+  .sec-head.center{margin-inline:auto;text-align:center}
+  .kicker{font-family:"Orbitron",sans-serif;font-size:12px;font-weight:800;letter-spacing:.34em;color:var(--cyan);text-transform:uppercase}
+  .sec-head h2{font-size:clamp(28px,4.4vw,42px);font-weight:800;text-transform:uppercase;margin:12px 0 10px}
+  .sec-head p{color:var(--muted);font-size:18px;font-weight:500}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .stat{
+    text-align:center;padding:26px 14px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line-soft);
+    clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+  }
+  .stat b{font-family:"Orbitron",sans-serif;font-size:clamp(26px,3.6vw,38px);font-weight:900;display:block}
+  .stat span{color:var(--muted);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px}
+
+  .modes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .mode{
+    position:relative;padding:26px 24px 24px;background:linear-gradient(165deg,var(--card2),var(--card) 60%);
+    border:1px solid var(--line-soft);overflow:hidden;transition:transform .2s ease,border-color .2s ease;
+    clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);
+  }
+  .mode:hover{transform:translateY(-5px);border-color:var(--line)}
+  .mode::after{content:attr(data-glyph);position:absolute;right:6px;bottom:-30px;font-family:"Orbitron",sans-serif;font-weight:900;font-size:96px;color:rgba(139,83,255,.10);transform:skewX(-10deg);pointer-events:none}
+  .mode-icon{width:52px;height:52px;display:grid;place-items:center;background:rgba(139,83,255,.16);border:1px solid var(--line);margin-bottom:16px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+  .mode-icon svg{width:27px;height:27px;color:var(--violet)}
+  .mode h3{font-size:19px;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+  .mode p{color:var(--muted);font-weight:500;position:relative;z-index:1}
+  .mode .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px;position:relative;z-index:1}
+  .tag{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--line);color:var(--violet);background:rgba(139,83,255,.10)}
+  .tag.free{color:var(--green);border-color:rgba(46,230,168,.45);background:rgba(46,230,168,.08)}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .why-list{display:grid;gap:14px}
+  .why{display:flex;gap:16px;padding:20px;background:rgba(23,17,38,.75);border:1px solid var(--line-soft);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+  .why-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;background:var(--grad);clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px)}
+  .why-icon svg{width:25px;height:25px;color:#fff}
+  .why h3{font-size:17px;text-transform:uppercase;margin-bottom:4px}
+  .why p{color:var(--muted);font-weight:500}
+
+  /* Wallet */
+  .wallet-card{
+    background:linear-gradient(150deg,#241647,#150e2c 62%);border:1px solid var(--line);padding:30px;position:relative;overflow:hidden;
+    clip-path:polygon(20px 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%,0 20px);
+    box-shadow:0 26px 60px rgba(0,0,0,.45),0 0 44px rgba(139,83,255,.18);
+  }
+  .wallet-card::after{content:"Z";position:absolute;right:-6px;top:-44px;font-family:"Orbitron",sans-serif;font-weight:900;font-size:190px;color:rgba(139,83,255,.12);transform:skewX(-10deg)}
+  .wallet-card small{letter-spacing:.3em;font-weight:700;color:var(--muted);text-transform:uppercase;font-size:11.5px}
+  .wallet-bal{font-family:"Orbitron",sans-serif;font-size:42px;font-weight:900;margin:6px 0 2px;position:relative;z-index:1}
+  .wallet-card>p{color:var(--muted);font-weight:600;position:relative;z-index:1}
+  .wallet-rows{margin-top:22px;display:grid;gap:10px;position:relative;z-index:1}
+  .wallet-row{display:flex;align-items:center;gap:12px;background:rgba(10,7,20,.55);border:1px solid var(--line-soft);padding:13px 15px}
+  .wallet-row b{font-size:15.5px}
+  .wallet-row span{display:block;color:var(--muted);font-size:13px;font-weight:600}
+  .wallet-row .amt{margin-left:auto;font-family:"Orbitron",sans-serif;font-weight:800;font-size:15px}
+  .amt.plus{color:var(--green)} .amt.minus{color:#ff8fa3}
+  .wallet-points{display:grid;gap:16px;margin-top:26px}
+  .wallet-points li{list-style:none;display:flex;gap:13px;color:var(--muted);font-weight:500;font-size:17.5px}
+  .wallet-points svg{width:23px;height:23px;flex:0 0 23px;color:var(--green);margin-top:3px}
+  .wallet-points b{color:var(--text)}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:step}
+  .step{
+    padding:28px 22px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line-soft);position:relative;
+    clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);
+  }
+  .step-num{font-family:"Orbitron",sans-serif;font-weight:900;font-size:44px;line-height:1;background:linear-gradient(120deg,#c9a8ff,#6B3ADB);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .step h3{font-size:16.5px;text-transform:uppercase;margin:14px 0 7px}
+  .step p{color:var(--muted);font-weight:500}
+  .install-note{
+    margin-top:22px;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;
+    background:rgba(255,215,106,.07);border:1px solid rgba(255,215,106,.35);
+    clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  }
+  .install-note svg{width:24px;height:24px;flex:0 0 24px;color:var(--gold);margin-top:2px}
+  .install-note p{color:#e9dfc4;font-weight:500}
+  .install-note b{color:var(--gold)}
+
+  /* Preview */
+  .preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+  .preview-item{text-align:center}
+  .preview-item .phone{width:min(262px,80vw);margin-inline:auto;animation:none}
+  .preview-item:nth-child(2) .phone{transform:translateY(18px);border-color:rgba(56,225,255,.45)}
+  .preview-item h3{font-size:16px;text-transform:uppercase;margin:22px 0 5px}
+  .preview-item:nth-child(2) h3{margin-top:40px}
+  .preview-item p{color:var(--muted);font-weight:500;max-width:30ch;margin-inline:auto}
+  .lb-row{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line-soft);padding:10px 12px;margin-bottom:8px;text-align:left}
+  .lb-rank{font-family:"Orbitron",sans-serif;font-weight:900;width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;background:rgba(139,83,255,.18);color:var(--violet);font-size:13px}
+  .lb-row:first-of-type .lb-rank{background:linear-gradient(120deg,#c9920e,#ffd76a);color:#2a1d00}
+  .lb-row b{font-size:14.5px;display:block;line-height:1.15}
+  .lb-row span{color:var(--muted);font-size:12px;font-weight:600}
+  .lb-row .pts{margin-left:auto;font-family:"Orbitron",sans-serif;font-weight:800;color:var(--gold);font-size:13.5px}
+  .profile-top{text-align:center;padding:8px 0 4px}
+  .avatar{width:72px;height:72px;margin:0 auto 10px;display:grid;place-items:center;background:var(--grad);font-family:"Orbitron",sans-serif;font-weight:900;font-size:30px;color:#fff;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+  .profile-top b{font-family:"Orbitron",sans-serif;font-size:16px;display:block}
+  .profile-top span{color:var(--muted);font-weight:600;font-size:13px}
+  .rank-bar{height:9px;background:rgba(255,255,255,.09);margin:14px 2px 6px;overflow:hidden}
+  .rank-bar i{display:block;height:100%;width:68%;background:linear-gradient(90deg,#8B53FF,#38e1ff)}
+  .mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}
+  .mini-stats div{background:var(--card);border:1px solid var(--line-soft);padding:10px 4px}
+  .mini-stats b{font-family:"Orbitron",sans-serif;font-size:16px;display:block}
+  .mini-stats span{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+  /* FAQ */
+  .faq{max-width:820px;margin-inline:auto;display:grid;gap:12px}
+  .faq-item{background:rgba(23,17,38,.8);border:1px solid var(--line-soft);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+  .faq-q{
+    width:100%;display:flex;align-items:center;gap:14px;text-align:left;background:none;border:0;color:var(--text);
+    font-family:"Rajdhani",sans-serif;font-size:18.5px;font-weight:700;padding:18px 20px;cursor:pointer;min-height:56px;
+  }
+  .faq-q .chev{margin-left:auto;flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;background:rgba(139,83,255,.16);border:1px solid var(--line);transition:transform .25s ease}
+  .faq-q .chev svg{width:15px;height:15px;color:var(--violet)}
+  .faq-item.open .faq-q .chev{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+  .faq-a p{padding:0 20px 19px;color:var(--muted);font-weight:500;font-size:17px}
+
+  /* Final CTA */
+  .final{
+    text-align:center;padding:58px 26px;position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#2a1660,#150e2c 58%,#1d0f42);border:1px solid var(--line);
+    clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px);
+    box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 60px rgba(139,83,255,.22);
+  }
+  .final::before{content:"Z";position:absolute;left:50%;top:50%;transform:translate(-50%,-54%) skewX(-10deg);font-family:"Orbitron",sans-serif;font-weight:900;font-size:340px;color:rgba(139,83,255,.10);pointer-events:none}
+  .final h2{font-size:clamp(28px,4.6vw,44px);font-weight:900;text-transform:uppercase;position:relative}
+  .final p{color:var(--muted);font-size:18.5px;font-weight:500;max-width:52ch;margin:14px auto 28px;position:relative}
+  .final .btn{position:relative}
+  .final small{display:block;margin-top:16px;color:var(--muted);font-weight:600;position:relative}
+
+  /* Footer */
+  footer{border-top:1px solid var(--line-soft);background:rgba(8,5,16,.85);padding:52px 0 34px;margin-top:20px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:38px}
+  .foot-grid p{color:var(--muted);font-weight:500;margin-top:14px;max-width:38ch}
+  .foot-grid h3{font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--violet);margin-bottom:15px}
+  .foot-grid ul{list-style:none;display:grid;gap:4px}
+  .foot-grid ul a{display:inline-flex;align-items:center;min-height:38px;color:var(--muted);font-weight:600;padding:4px 0}
+  .foot-grid ul a:hover{color:#fff}
+  .age-note{
+    margin-top:36px;display:flex;gap:15px;align-items:flex-start;padding:18px 20px;
+    border:1px solid rgba(255,143,163,.4);background:rgba(255,90,120,.06);
+    clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);
+  }
+  .age-badge{flex:0 0 46px;width:46px;height:46px;border-radius:50%;border:3px solid #ff5a78;display:grid;place-items:center;font-family:"Orbitron",sans-serif;font-weight:900;font-size:14px;color:#ff8fa3}
+  .age-note p{color:#e6cdd4;font-weight:500}
+  .age-note b{color:#fff}
+  .foot-bottom{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;margin-top:30px;padding-top:22px;border-top:1px solid var(--line-soft);color:var(--muted);font-weight:600;font-size:14.5px}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,80px);z-index:90;background:#1d1533;border:1px solid var(--line);color:var(--text);
+    font-weight:700;padding:14px 22px;box-shadow:0 18px 44px rgba(0,0,0,.55);transition:transform .3s ease;max-width:calc(100vw - 36px);text-align:center;
+    clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  }
+  .toast.show{transform:translate(-50%,0)}
+
+  /* Reveal: content is always visible; .in only plays a gentle entrance */
+  .reveal{opacity:1}
+  .reveal.in{animation:riseIn .55s ease both}
+  @keyframes riseIn{from{opacity:.25;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+  @media (max-width:960px){
+    nav.links{display:none}
+    .nav .btn{margin-left:auto}
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .hero{padding-top:44px;text-align:center}
+    .hero p.lead{margin-inline:auto}
+    .hero-cta{justify-content:center}
+    .trust-row{margin-inline:auto;text-align:left}
+    .modes{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:36px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .preview-grid{grid-template-columns:1fr;gap:40px}
+    .preview-item:nth-child(2) .phone{transform:none}
+    .preview-item:nth-child(2) h3{margin-top:22px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    body{font-size:16px}
+    section{padding:52px 0}
+    .brand-tag{display:none}
+    .brand-name{font-size:16px}
+    .nav .btn{padding:10px 14px;font-size:12px}
+    .trust-row{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .modes{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .hero-cta .btn{width:100%}
+    .foot-grid{grid-template-columns:1fr}
+    .wallet-bal{font-size:34px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="ZX BATTLE home">
+      <span class="zlogo zx-logo" aria-hidden="true"></span>
+      <span>
+        <span class="brand-name">ZX <em>BATTLE</em></span>
+        <span class="brand-tag">PLAY &middot; COMPETE &middot; WIN</span>
+      </span>
+    </a>
+    <nav class="links" aria-label="Page sections">
+      <a href="#modes">Modes</a>
+      <a href="#why">Why ZX</a>
+      <a href="#wallet">Wallet</a>
+      <a href="#how">How It Works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="#download">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
+      Download App
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-logo zx-logo" role="img" aria-label="ZX BATTLE logo"></span>
+        <span class="live-pill"><span class="live-dot"></span> Tournaments open every day</span>
+        <h1>Your skill.<br />Your squad.<br /><span class="grad-text">Your battle.</span></h1>
+        <p class="lead">ZX BATTLE is a tournament arena built for mobile gamers. Join Solo, Duo or Squad matches across BR, CS and LW formats, fight for the top spot, and let your gameplay do the talking.</p>
+        <div class="hero-cta">
+          <!-- ============================================================
+               OWNER — APK DOWNLOAD LINK SIRF YAHAN BADLO
+               Neeche wale button ke href="#" ki jagah asli APK link
+               daal do. Header aur neeche wale Download button
+               apne aap isi link ko follow karenge, aur kahin
+               badalne ki zaroorat nahi hai.
+               ============================================================ -->
+          <a class="btn" id="downloadBtn" href="https://raw.githubusercontent.com/arayanshstan/zx-website/main/public/app-debug.apk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost" href="#modes">Explore Modes</a>
+        </div>
+        <p class="hero-note">Free Android download &middot; <b>18+ players only</b> &middot; No PC needed</p>
+
+        <div class="trust-row">
+          <div class="trust">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            <div><b>Fair play first</b><span>Anti-cheat checks keep every lobby clean.</span></div>
+          </div>
+          <div class="trust">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+            <div><b>Clear wallet</b><span>Every coin in and out, shown in your history.</span></div>
+          </div>
+          <div class="trust">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+            <div><b>Room alerts</b><span>Room ID and password reach you in the app.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone-stage" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="app-head">
+            <span class="zlogo zx-logo" aria-hidden="true"></span>
+            <div><b>ZX BATTLE</b><small>TOURNAMENT ARENA</small></div>
+            <span class="wallet-chip">&#8377; 250</span>
+          </div>
+          <div class="app-banner">
+            <small>FEATURED MATCH</small>
+            <b>Squad BR Showdown</b>
+            <span>Top teams take the prize pool</span>
+          </div>
+          <p class="app-sec">UPCOMING MATCHES</p>
+          <div class="match">
+            <span class="match-badge">BR</span>
+            <div><b>Solo Battle Royale</b><span>Per Kill rewards &middot; Starts soon</span></div>
+            <span class="join">JOIN</span>
+          </div>
+          <div class="match">
+            <span class="match-badge cyan">CS</span>
+            <div><b>Duo Clash Squad</b><span>Fast rounds &middot; Team play</span></div>
+            <span class="join">JOIN</span>
+          </div>
+          <div class="match">
+            <span class="match-badge gold">LW</span>
+            <div><b>Lone Wolf 1v1</b><span>Free match &middot; Prove yourself</span></div>
+            <span class="join">JOIN</span>
+          </div>
+          <div class="app-tabs">
+            <span class="on"><i>&#8962;</i>Home</span>
+            <span><i>&#9733;</i>Ranks</span>
+            <span><i>&#8377;</i>Wallet</span>
+            <span><i>&#9679;</i>Profile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span><b>Solo</b> &middot; Duo &middot; Squad</span><span>BR <b>Battle Royale</b></span><span>CS <b>Clash Squad</b></span><span>LW <b>Lone Wolf</b></span><span><b>Per Kill</b> Rewards</span><span><b>Free</b> Matches</span><span><b>Survival</b> Mode</span><span>Daily <b>Tournaments</b></span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section style="padding-bottom:10px">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><b class="grad-text">5+</b><span>Match Types</span></div>
+        <div class="stat"><b class="grad-text">3</b><span>Team Sizes</span></div>
+        <div class="stat"><b class="grad-text">4</b><span>Quick Steps</span></div>
+        <div class="stat"><b class="grad-text">18+</b><span>Players Only</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODES -->
+  <section id="modes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Game Modes</span>
+        <h2>Pick your <span class="grad-text">battlefield</span></h2>
+        <p>Short clashes or full-map wars — there is a lobby for every play style. Enter alone, bring a partner, or drop in with your whole squad.</p>
+      </div>
+      <div class="modes">
+        <article class="mode reveal" data-glyph="S">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+          <h3>Solo &middot; Duo &middot; Squad</h3>
+          <p>Play your way. Go lone-wolf in Solo, sync up with one partner in Duo, or call the shots with a full Squad of four.</p>
+          <div class="tags"><span class="tag">1 Player</span><span class="tag">2 Players</span><span class="tag">4 Players</span></div>
+        </article>
+        <article class="mode reveal" data-glyph="BR">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></div>
+          <h3>BR &middot; CS &middot; LW</h3>
+          <p>Battle Royale for the long game, Clash Squad for fast team rounds, and Lone Wolf for pure 1v1 skill checks.</p>
+          <div class="tags"><span class="tag">Battle Royale</span><span class="tag">Clash Squad</span><span class="tag">Lone Wolf</span></div>
+        </article>
+        <article class="mode reveal" data-glyph="K">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+          <h3>Per Kill</h3>
+          <p>Every elimination counts. Rack up kills and earn rewards for each one — aggressive players get paid for their aim.</p>
+          <div class="tags"><span class="tag">Kill Rewards</span><span class="tag">Fast Pace</span></div>
+        </article>
+        <article class="mode reveal" data-glyph="F">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+          <h3>Free Match</h3>
+          <p>New here? Start with free-entry matches. Learn the lobby flow, test your loadout and build confidence at zero cost.</p>
+          <div class="tags"><span class="tag free">Zero Entry</span><span class="tag">Beginner Friendly</span></div>
+        </article>
+        <article class="mode reveal" data-glyph="V">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-10A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.3 11C19 16.4 12 21 12 21z"/></svg></div>
+          <h3>Survival</h3>
+          <p>Outlast the lobby. The longer you stay alive and the higher you place, the bigger your share of the rewards.</p>
+          <div class="tags"><span class="tag">Last Standing</span><span class="tag">Placement Rewards</span></div>
+        </article>
+        <article class="mode reveal" data-glyph="Z">
+          <div class="mode-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></div>
+          <h3>Leaderboard Challenges</h3>
+          <p>Climb the ranks across the season. Top performers on the leaderboard earn bragging rights and special rewards.</p>
+          <div class="tags"><span class="tag">Rank Journey</span><span class="tag">Season Rewards</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" style="padding-top:20px">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="kicker">Why ZX BATTLE</span>
+        <h2 style="font-size:clamp(28px,4.4vw,42px);font-weight:800;text-transform:uppercase;margin:12px 0 14px">Built by gamers,<br /><span class="grad-text">for gamers</span></h2>
+        <p style="color:var(--muted);font-size:18px;font-weight:500;max-width:46ch">No confusing menus, no waiting around. ZX BATTLE keeps the focus where it belongs — on the match. Join a lobby in taps, get your room details on time, and track every result from your profile.</p>
+        <div style="margin-top:28px">
+          <a class="btn" href="#how">See How It Works</a>
+        </div>
+      </div>
+      <div class="why-list">
+        <div class="why reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></span>
+          <div><h3>Fast match entry</h3><p>Pick a match, confirm your slot, and you are in. Room ID and password appear in the app before start time.</p></div>
+        </div>
+        <div class="why reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div><h3>Fair play, enforced</h3><p>Device checks and result reviews keep hackers and teamers out, so real skill decides the winner.</p></div>
+        </div>
+        <div class="why reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M15.5 4.1a3.5 3.5 0 0 1 0 6.8"/></svg></span>
+          <div><h3>Squad up easily</h3><p>Plan with your team before the drop, share slots with friends, and coordinate your strategy in one place.</p></div>
+        </div>
+        <div class="why reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20l1.1-5A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+          <div><h3>Support that replies</h3><p>Stuck with a match or a payment? Reach the team from inside the app and get a real answer.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WALLET -->
+  <section id="wallet" style="padding-top:20px">
+    <div class="wrap split">
+      <div class="wallet-card reveal" aria-hidden="true">
+        <small>ZX Wallet Balance</small>
+        <div class="wallet-bal">&#8377; 1,250</div>
+        <p>Coins ready for your next match</p>
+        <div class="wallet-rows">
+          <div class="wallet-row">
+            <div><b>Match winnings</b><span>Squad BR &middot; 1st place</span></div>
+            <span class="amt plus">+ &#8377;500</span>
+          </div>
+          <div class="wallet-row">
+            <div><b>Per Kill reward</b><span>7 kills &middot; Solo BR</span></div>
+            <span class="amt plus">+ &#8377;140</span>
+          </div>
+          <div class="wallet-row">
+            <div><b>Match entry</b><span>Duo Clash Squad</span></div>
+            <span class="amt minus">- &#8377;40</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="kicker">Wallet</span>
+        <h2 style="font-size:clamp(28px,4.4vw,42px);font-weight:800;text-transform:uppercase;margin:12px 0 6px">Your coins,<br /><span class="grad-text">under your control</span></h2>
+        <ul class="wallet-points">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Add coins in seconds</b> with quick top-ups, or use the manual option if you prefer.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Winnings land in your wallet</b> after results are verified — no chasing anyone for your prize.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Full history, always visible.</b> Entries, rewards and withdrawals are listed with dates and amounts.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Withdraw your winnings</b> straight from the app whenever you are ready.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">Get Started</span>
+        <h2>In the lobby in <span class="grad-text">4 steps</span></h2>
+        <p>From download to first drop — it takes just a few minutes.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <h3>Download the APK</h3>
+          <p>Tap the download button on this page and install the ZX BATTLE app on your Android phone.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <h3>Create your account</h3>
+          <p>Sign up with your email, set your in-game name and UID, and your player profile is ready.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <h3>Join a match</h3>
+          <p>Choose Solo, Duo or Squad, pick BR, CS or LW, and confirm your slot before the lobby fills.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <h3>Play &amp; win</h3>
+          <p>Get the room ID in the app, drop in on time, and fight for kills, placement and the prize.</p>
+        </div>
+      </div>
+      <div class="install-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        <p><b>Seeing a security warning while installing?</b> That is normal for apps downloaded outside the Play Store. Tap <b>More details</b>, then <b>Install anyway</b>, and allow installation from your browser if your phone asks. The app will install right after.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP PREVIEW -->
+  <section id="preview" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">App Preview</span>
+        <h2>Inside <span class="grad-text">ZX BATTLE</span></h2>
+        <p>A clean, fast interface made for phones — everything important is one tap away.</p>
+      </div>
+      <div class="preview-grid">
+        <div class="preview-item reveal">
+          <div class="phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="app-head">
+              <span class="zlogo zx-logo" aria-hidden="true"></span>
+              <div><b>ZX BATTLE</b><small>TOURNAMENT ARENA</small></div>
+              <span class="wallet-chip">&#8377; 250</span>
+            </div>
+            <div class="app-banner">
+              <small>DAILY FREE MATCH</small>
+              <b>Free Entry Lobby</b>
+              <span>Practice, earn, level up</span>
+            </div>
+            <p class="app-sec">MATCHES FOR YOU</p>
+            <div class="match"><span class="match-badge">BR</span><div><b>Squad Battle Royale</b><span>Survival rewards</span></div><span class="join">JOIN</span></div>
+            <div class="match"><span class="match-badge cyan">CS</span><div><b>Solo Clash Squad</b><span>Quick 1v1 rounds</span></div><span class="join">JOIN</span></div>
+            <div class="match"><span class="match-badge gold">PK</span><div><b>Per Kill Special</b><span>Every kill pays</span></div><span class="join">JOIN</span></div>
+            <div class="app-tabs"><span class="on"><i>&#8962;</i>Home</span><span><i>&#9733;</i>Ranks</span><span><i>&#8377;</i>Wallet</span><span><i>&#9679;</i>Profile</span></div>
+          </div>
+          <h3>Match Lobby</h3>
+          <p>All live and upcoming tournaments in one feed, with entry and timing at a glance.</p>
+        </div>
+        <div class="preview-item reveal">
+          <div class="phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="app-head">
+              <span class="zlogo zx-logo" aria-hidden="true"></span>
+              <div><b>LEADERBOARD</b><small>TOP PLAYERS</small></div>
+            </div>
+            <p class="app-sec">THIS SEASON</p>
+            <div class="lb-row"><span class="lb-rank">1</span><div><b>ShadowFox</b><span>Heroic &middot; 142 wins</span></div><span class="pts">9,840</span></div>
+            <div class="lb-row"><span class="lb-rank">2</span><div><b>ViperQueen</b><span>Heroic &middot; 131 wins</span></div><span class="pts">9,210</span></div>
+            <div class="lb-row"><span class="lb-rank">3</span><div><b>GhostRiderX</b><span>Diamond &middot; 118 wins</span></div><span class="pts">8,675</span></div>
+            <div class="lb-row"><span class="lb-rank">4</span><div><b>BlazeOP</b><span>Diamond &middot; 104 wins</span></div><span class="pts">7,930</span></div>
+            <div class="lb-row"><span class="lb-rank">5</span><div><b>SniperWolf</b><span>Platinum &middot; 96 wins</span></div><span class="pts">7,115</span></div>
+            <div class="app-tabs"><span><i>&#8962;</i>Home</span><span class="on"><i>&#9733;</i>Ranks</span><span><i>&#8377;</i>Wallet</span><span><i>&#9679;</i>Profile</span></div>
+          </div>
+          <h3>Leaderboard</h3>
+          <p>Track the best players of the season and chase your own spot at the top.</p>
+        </div>
+        <div class="preview-item reveal">
+          <div class="phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="profile-top">
+              <div class="avatar">Z</div>
+              <b>YourPlayerName</b>
+              <span>Level 24 &middot; Diamond Rank</span>
+            </div>
+            <div class="rank-bar"><i></i></div>
+            <p style="text-align:center;color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.08em">RANK JOURNEY &middot; 68% TO HEROIC</p>
+            <div class="mini-stats">
+              <div><b>312</b><span>Matches</span></div>
+              <div><b>87</b><span>Wins</span></div>
+              <div><b>1,240</b><span>Kills</span></div>
+            </div>
+            <p class="app-sec">MY WALLET</p>
+            <div class="match"><span class="match-badge gold">&#8377;</span><div><b>Wallet Balance</b><span>Ready to play or withdraw</span></div><span class="join">&#8377;1,250</span></div>
+            <div class="app-tabs"><span><i>&#8962;</i>Home</span><span><i>&#9733;</i>Ranks</span><span><i>&#8377;</i>Wallet</span><span class="on"><i>&#9679;</i>Profile</span></div>
+          </div>
+          <h3>Player Profile</h3>
+          <p>Your rank, level, match history and wallet — your whole journey in one screen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">FAQ</span>
+        <h2>Questions? <span class="grad-text">Answered.</span></h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">How do I download and install ZX BATTLE?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Tap the Download APK button on this page, open the downloaded file, and allow installation from your browser if your phone asks. If a security warning appears, tap More details and then Install anyway — this is standard for apps installed outside the Play Store.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">Which game modes can I play?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>You can join Solo, Duo and Squad matches across BR (Battle Royale), CS (Clash Squad) and LW (Lone Wolf) formats. There are also Per Kill matches, free-entry matches and Survival mode, so you can pick whatever suits your play style.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">How do I get the room ID and password?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Once you join a match, the room ID and password are shown inside the app for joined players before the match starts. Keep notifications on so you never miss the start time.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">How do winnings and withdrawals work?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>After a match, results are verified and your winnings are credited to your ZX wallet. You can see every entry, reward and withdrawal in your wallet history, and request a withdrawal from inside the app.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">What happens if someone cheats?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>Fair play is enforced with device checks and result reviews. Players using hacks, panels or unfair teaming can be blocked from matches and withdrawals. If you spot something wrong, report it to support from inside the app.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">Who can play on ZX BATTLE?
+            <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </button>
+          <div class="faq-a"><p>ZX BATTLE is for players aged 18 and above. Paid contests may not be available in states where skill-based gaming for prizes is restricted — please check the policy pages in the app for the current list and rules.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="download" style="padding-top:10px">
+    <div class="wrap">
+      <div class="final reveal">
+        <h2>The lobby is waiting.<br /><span class="grad-text">Drop in.</span></h2>
+        <p>Download ZX BATTLE, claim your slot in the next match, and show the lobby what your squad is made of.</p>
+        <a class="btn" href="#top" data-download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 11 6 6 6-6"/><path d="M4 21h16"/></svg>
+          Download APK — Free
+        </a>
+        <small>Android &middot; 18+ only &middot; Play responsibly</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="ZX BATTLE home">
+          <span class="zlogo zx-logo" aria-hidden="true"></span>
+          <span><span class="brand-name">ZX <em>BATTLE</em></span><span class="brand-tag">PLAY &middot; COMPETE &middot; WIN</span></span>
+        </a>
+        <p>A skill-based tournament arena for mobile gamers. Solo, Duo and Squad battles across BR, CS and LW — fair lobbies, clear wallet, real competition.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#modes">Game Modes</a></li>
+          <li><a href="#why">Why ZX BATTLE</a></li>
+          <li><a href="#wallet">Wallet</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <ul>
+          <li><a href="#faq">Terms &amp; Conditions</a></li>
+          <li><a href="#faq">Privacy Policy</a></li>
+          <li><a href="#faq">Refund Policy</a></li>
+          <li><a href="#faq">Fair Play Policy</a></li>
+          <li><a href="#faq">Responsible Play</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="age-note">
+      <span class="age-badge">18+</span>
+      <p><b>Strictly for players aged 18 and above.</b> ZX BATTLE hosts skill-based gaming contests. Paid contests may be unavailable in states where such contests are restricted by law. Play responsibly and within your limits — gaming should stay fun.</p>
+    </div>
+
+    <div class="foot-bottom">
+      <span>&copy; <span id="year">2026</span> ZX BATTLE. All rights reserved.</span>
+      <span>Made for gamers, by gamers.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Footer year
+  document.getElementById("year").textContent = String(new Date().getFullYear());
+
+  // Duplicate ticker content once so the loop is seamless
+  var track = document.getElementById("tickerTrack");
+  if (track) track.innerHTML += track.innerHTML;
+
+  // Download buttons: hero #downloadBtn is where the owner pastes the APK link.
+  // Until a real link is set (href="#"), show a friendly message instead of jumping.
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 3200);
+  }
+
+  var mainBtn = document.getElementById("downloadBtn");
+  function apkLinkReady() {
+    if (!mainBtn) return false;
+    var href = mainBtn.getAttribute("href") || "";
+    return href !== "" && href !== "#";
+  }
+
+  if (mainBtn) {
+    mainBtn.addEventListener("click", function (e) {
+      if (!apkLinkReady()) {
+        e.preventDefault();
+        showToast("APK download link coming soon. Stay ready, soldier!");
+      }
+    });
+  }
+
+  // Secondary download buttons follow the main button's link
+  var extras = document.querySelectorAll("[data-download]");
+  extras.forEach(function (btn) {
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (apkLinkReady()) {
+        window.location.href = mainBtn.getAttribute("href");
+      } else {
+        showToast("APK download link coming soon. Stay ready, soldier!");
+      }
+    });
+  });
+
+  // FAQ accordion (one open at a time)
+  var items = document.querySelectorAll(".faq-item");
+  items.forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    var a = item.querySelector(".faq-a");
+    q.addEventListener("click", function () {
+      var isOpen = item.classList.contains("open");
+      items.forEach(function (other) {
+        other.classList.remove("open");
+        other.querySelector(".faq-a").style.maxHeight = "0px";
+        other.querySelector(".faq-q").setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        item.classList.add("open");
+        a.style.maxHeight = a.scrollHeight + "px";
+        q.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
